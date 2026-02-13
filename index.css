@@ -1,0 +1,30 @@
+:root{
+	--yellow: hsl(47, 88%, 63%);
+	--white: hsl(0, 0%, 100%);
+	--gray-500: hsl(0, 0%, 42%);
+	--gray-950: hsl(0, 0%, 7%);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+	font-family: 'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	font-size:16px;
+	margin:0;
+	background:var(--white);
+	color:var(--gray-950);
+}
+
+.card.bg-dark{background:var(--gray-950)!important}
+.text-warning{color:var(--yellow)!important}
+
+.card-title{font-weight:800}
+.fw-semibold{font-weight:600}
+
+.attribution a{color:inherit;text-decoration:underline}
+
+/* Small tweak to ensure the illustration scales and keeps aspect */
+.card img{object-fit:cover}
+
+/* Phase 2 will refine spacing, sizes and exact typography to match Figma */
+
