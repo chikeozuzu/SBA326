@@ -1,3 +1,7 @@
+# SBA 307: Design and Development
+
+This skill-based assessment measures understanding of the design and development process, Figma, and the CSS libraries, as well as the capability to implement designs accurately.
+
 # Frontend Mentor - Blog preview card
 
 ![Design preview for the Blog preview card coding challenge](./preview.jpg)
