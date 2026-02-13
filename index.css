@@ -33,10 +33,24 @@ body{
 .card img{display:block;width:100%;height:100%;object-fit:cover}
 .card .col-12.col-lg-6:first-child img{border-top-left-radius:16px;border-bottom-left-radius:16px}
 
+/* Mobile: image sits on top so round top corners */
+@media(max-width:719px){
+	.card .col-12.col-lg-6:first-child img{border-top-right-radius:16px;border-bottom-left-radius:0}
+}
+@media(min-width:720px){
+	.card .col-12.col-lg-6:first-child img{border-top-right-radius:0;border-bottom-left-radius:16px}
+}
+
 /* Card body spacing */
 .card-body{padding:20px}
 @media(min-width:720px){
 	.card-body{padding:32px}
+}
+
+/* Title sizing */
+.card-title{font-size:18px}
+@media(min-width:720px){
+	.card-title{font-size:24px}
 }
 
 /* Author */
@@ -48,6 +62,23 @@ body{
 
 /* Ensure links don't inherit awkward colors */
 .card a{color:var(--white)}
+
+/* Read-time pill */
+.read-time-pill{
+	display:inline-block;
+	background: rgba(255,255,255,0.08);
+	color:var(--white);
+	padding:6px 10px;
+	border-radius:999px;
+	font-weight:700;
+	font-size:14px;
+}
+
+/* Subtle card hover lift for desktop */
+@media(min-width:720px){
+	.card{transition:transform .24s ease,box-shadow .24s ease}
+	.card:hover{transform:translateY(-6px);box-shadow:0 30px 50px rgba(10,10,12,0.45)}
+}
 
 /* Phase 3 will fine-tune font sizes, exact spacing and any micro-interactions */
 
